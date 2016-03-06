@@ -1,3 +1,7 @@
+### v0.8.9 March 6, 2016
+- Urgent Bug fix --- had a type error in NBA.js, accidentally renamed var and somehow missed typeerror ... so dumb, idiotic, argh
+- Scroll through dates! Have added buttons to view yesterday's games, tomorrow's games (can keep clicking to go back and forward indefinitely), and a button to get back to today
+
 ### v0.8.5 March 4, 2016
 
 - I have made a change log! since I run the dev branch on my computer its hard to remember what I've changed, and sometimes even to push updates at all!
