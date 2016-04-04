@@ -1,3 +1,8 @@
+### v0.9.1 April 4, 2016
+- Widget resizing completely changed. No longer stretch, change a little depending on screen width instead.
+- Little tune-ups for UI.
+- Lots of behind the scene code revamp for future changes.
+
 ### v0.9.0 March 14, 2016
 - NFL draft date fixed
 - NBA close game bug fix (less than a minute left, wouldn't mark close games as close games)
