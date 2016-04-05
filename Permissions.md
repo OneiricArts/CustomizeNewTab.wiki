@@ -1,0 +1,4 @@
+- "storage"
+- "http://www.nfl.com/"
+- "http://\*.nba.com/\*"
+- "topSites"
