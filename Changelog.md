@@ -1,3 +1,9 @@
+### v0.9.2 April 10, 2016
+- Speed! Focused on compression/uglify/efficiency. Removed libraries not needed, or currently in use.
+  - Background: now gradient. can easily change (or allow for customization). faster.
+- behind the scenes: build process with Gulp. 
+  - dev button on top bar, easy access to resetting (doesn't do much yet)
+
 ### v0.9.1 April 4, 2016
 - Widget resizing completely changed. No longer stretch, change a little depending on screen width instead.
 - Little tune-ups for UI.
