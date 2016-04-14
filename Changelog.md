@@ -1,3 +1,7 @@
+### v0.9.3 April 13, 2016
+- Hotfix! NBA returns 404 on days w/o scheduled games, wasn't handled because I'm an idiot. Will put a real fix for these situations soon.
+- More speed - all css inlined into HTML (since not worried about caching, but one time load)
+
 ### v0.9.2 April 10, 2016
 - Speed! Focused on compression/uglify/efficiency. Removed libraries not needed, or currently in use.
   - Background: now gradient. can easily change (or allow for customization). faster.
