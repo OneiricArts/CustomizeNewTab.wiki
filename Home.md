@@ -1,3 +1,6 @@
+_Cleaning up / changing a lot right now. Will be much more organized in by October 15th_
+
+Build page is good starting point if you want to make changes to the code.
 
 ## Future Plans
 
