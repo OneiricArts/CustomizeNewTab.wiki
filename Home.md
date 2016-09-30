@@ -1,4 +1,3 @@
-Welcome to the CustomizeNewTab wiki!
 
 ## Future Plans
 
