@@ -1,7 +1,7 @@
-####Classes Structure
+####Overview
 - the code for the project is in /source/
-- Building with gulp. Ever requirement you need to build is referenced in there. 
-  - Process (minified, concatenated, babeled, etc.) files are put into Chrome/src/
+- Building with gulp. Every requirement you need to build is referenced in there. 
+  - Processed (minified, concatenated, babeled, etc.) files are put into Chrome/src/
 
 
 ####Classes Structure
