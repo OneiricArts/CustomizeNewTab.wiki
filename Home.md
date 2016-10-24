@@ -1,7 +1,15 @@
-_Cleaning up / changing a lot right now. Will be much more organized in by October 15th_
+## Table of Contents
 
-Build page is good starting point if you want to make changes to the code.
+### Links for Users
+* Concerned about Permissions? [Explanation] (https://github.com/OneiricArts/CustomizeNewTab/wiki/Permissions)
+* How to take advantage of all the features? [Hints] (https://github.com/OneiricArts/CustomizeNewTab/wiki/Hints)
+* What has changed recently? [Changelog] (https://github.com/OneiricArts/CustomizeNewTab/wiki/Changelog)
+
+### Links for devs
+* How do I build and start coding? [Guide] (https://github.com/OneiricArts/CustomizeNewTab/wiki/Build)
+
 
 ## Future Plans
 
 * Firefox addon: while they have implemented Web Extensions, they haven't implemented `chrome_url_overrides`, which is needed to override the new tab page. [Link to Bugzilla thread on progress.](https://bugzilla.mozilla.org/show_bug.cgi?id=1234150)
+* UI overhaul with Bootsrap 4 and/or Flexbox
