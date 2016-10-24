@@ -6,7 +6,7 @@
 * What has changed recently? [Changelog] (https://github.com/OneiricArts/CustomizeNewTab/wiki/Changelog)
 
 ### Links for devs
-* How do I build and start coding? [Guide] (https://github.com/OneiricArts/CustomizeNewTab/wiki/Build)
+* How do I build and start coding? [Build how-to steps] (https://github.com/OneiricArts/CustomizeNewTab/wiki/Build)
 
 
 ## Working on / Future Plans
