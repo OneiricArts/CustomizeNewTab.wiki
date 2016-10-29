@@ -3,7 +3,8 @@
 ### Links for Users
 * Concerned about Permissions? [Explanation] (https://github.com/OneiricArts/CustomizeNewTab/wiki/Permissions)
 * How to take advantage of all the features? [Hints] (https://github.com/OneiricArts/CustomizeNewTab/wiki/Hints)
-* What has changed recently? [Changelog] (https://github.com/OneiricArts/CustomizeNewTab/wiki/Changelog)
+* What has changed recently? [Releases + Changelog summary] (https://github.com/OneiricArts/CustomizeNewTab/releases)
+  * [previous chnagelog] (https://github.com/OneiricArts/CustomizeNewTab/wiki/Changelog)
 
 ### Links for devs
 * How do I build and start coding? [Build how-to steps] (https://github.com/OneiricArts/CustomizeNewTab/wiki/Build)
