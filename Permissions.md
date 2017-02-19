@@ -1,6 +1,6 @@
 ## Current Chrome permissions
 
-To be really diligent, look in `manifest.json` for the most update permissions (in case I forget to update this).
+To be really diligent, look in [manifest.json](https://github.com/OneiricArts/CustomizeNewTab/blob/master/Chrome/manifest.json) for the most up-to-date permissions (might contain some permissions I am testing and not pushed to extension yet) and then compare with [Chrome Developer docs](https://developer.chrome.com/apps/declare_permissions) for the use.
 
 ```
 "permissions": [
