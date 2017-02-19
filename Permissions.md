@@ -30,4 +30,4 @@ Needed for access to the top sites on Chrome's standard new tab page. Used in th
 
 ### content_security_policy
 
-Used for Google Analytics. I use this data to see how much each feature is used. This allows me to focus on the aspects that most users care about, or access how I can better implement a feature that is not often used.
+Used for Google Analytics. I use this data to see how much each feature is used. This allows me to focus on the aspects that most users care about, or assess how I can better implement a feature that is not often used.
