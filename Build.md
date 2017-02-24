@@ -1,7 +1,7 @@
 How to build SportsNewTabPage:
 
 1. Clone repo
- * create an empty `./Chrome/src/` directory
+ * create an empty `./Chrome/src/` directory (didn't want to force git to commit an empty dir)
 
 2. Install npm (I like to use homebrew, but there are many options)
 
