@@ -11,6 +11,6 @@ How to build SportsNewTabPage:
  * `npm install gulpjs/gulp-cli -g`
  * `npm install gulpjs/gulp#4.0 --save-dev`
 
-5. Go through [`gulpfile.js`](https://github.com/OneiricArts/CustomizeNewTab/blob/master/gulpfile.js) to see which command you need for which type of build and then run `gulp <command>`in the root directory of the project (where `gulpfile.js` is located)
+5. Default `gulp` command will build to a usable version. Go through [`gulpfile.js`](https://github.com/OneiricArts/CustomizeNewTab/blob/master/gulpfile.js) to see which command you need for which type of build (compressed, firefox, etc.) and then run `gulp <command>`in the root directory of the project (where `gulpfile.js` is located)
 
 Note: all npm packages needed are included in repo.
