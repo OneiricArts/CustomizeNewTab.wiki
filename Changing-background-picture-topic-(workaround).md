@@ -6,7 +6,8 @@ https://developers.google.com/web/tools/chrome-devtools/console/javascript
 ### 2. Enter function with topic
 
 copy paste `window.CNT_setBackgroundTopic(<topic>)` into the console
-replace `<topic>` with whatever topic you'd like and hit `enter`
+replace `<topic>` with whatever topic you'd like and hit `enter`.
+Make sure `<topic>` has `""` around it, e.g. `"mountains" -- look at the example below
 
 You should see something like so:
 
